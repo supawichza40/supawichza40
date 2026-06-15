@@ -11,9 +11,10 @@
 ### UKFinnovator — The Concentrator · DeFi market-making
 A defensive liquidity-provision strategy for a Uniswap-v3-style AMM: quote tightly
 when the market is calm, and **freeze** through turbulence to avoid being picked off
-by arbitrage. **Rank #1 on the official grader** (+70.9 mean, ~3× the baselines),
-with the lowest crash risk of any strategy I tested.
-**[→ Repo](https://github.com/supawichza40/concentrator-lp-strategy)** · *live demo: coming soon*
+by arbitrage. **Beats every provided baseline (~3×) on the challenge's automated
+grader** (+70.9 mean), with the lowest crash risk of any strategy I tested. *(Didn't
+win the hackathon — the judges were after RL/ML — but a clean, honest technical result.)*
+**[→ Repo](https://github.com/supawichza40/concentrator-lp-strategy)** · **[▶ Live demo](https://concentrator-lp-strategy-2mlbyu39s8ybvmygukhhid.streamlit.app/)**
 
 <!-- Add new hackathons on top as you go:
 ### <Hackathon> — <Project> · <domain>
