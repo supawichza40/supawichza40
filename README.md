@@ -1,4 +1,4 @@
-# Hi, I'm Supawich 👋
+# Hi, I'm Supavich 👋
 
 > Builder at hackathons — I like turning a messy real-world problem into a tested,
 > shippable model, *fast*. Background in finance + technology; currently going deeper
@@ -32,6 +32,6 @@ with the lowest crash risk of any strategy I tested.
 
 ## 📫 Reach me
 
-<!-- TODO: add your links -->
-- LinkedIn: _add link_
-- Email: _add email_
+- 📧 [supawichza@gmail.com](mailto:supawichza@gmail.com)
+<!-- LinkedIn: add your profile URL here when ready, e.g. - 💼 [LinkedIn](https://linkedin.com/in/your-handle) -->
+
